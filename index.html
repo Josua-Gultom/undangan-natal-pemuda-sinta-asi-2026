@@ -266,14 +266,15 @@
     opacity: 0.7;
 }
 
-/* FIX JUDUL THE FINAL CUT */
+/* FIX UKURAN JUDUL THE FINAL CUT */
 #opening-title {
     width: 100%;
     max-width: 100%;
     text-align: center;
-    font-size: clamp(32px, 9vw, 64px) !important;
+    font-size: clamp(48px, 13vw, 72px) !important;
     line-height: 0.95 !important;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.01em !important;
+    margin: 0 auto;
 }
 
 #opening-title span {
@@ -283,38 +284,16 @@
 
 @media (max-width: 650px) {
     #opening-title {
-        font-size: clamp(30px, 9vw, 42px) !important;
-        letter-spacing: 0;
+        font-size: clamp(42px, 13vw, 54px) !important;
+        letter-spacing: 0 !important;
     }
 }
-/* FINAL FIX - THE FINAL CUT */
-#opening-title {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    text-align: center !important;
-    font-size: clamp(30px, 9vw, 64px) !important;
-    line-height: 0.95 !important;
-    letter-spacing: 0 !important;
-}
 
-#opening-title span {
-    display: block !important;
-    width: 100% !important;
-    white-space: nowrap !important;
-    word-break: keep-all !important;
-    overflow-wrap: normal !important;
-}
-
-#opening-title span:last-child {
-    white-space: nowrap !important;
-}
-
-@media (max-width: 650px) {
+/* @media (max-width: 650px) {
     #opening-title {
-        font-size: clamp(27px, 9vw, 42px) !important;
+        font-size: clamp(38px, 12vw, 52px) !important;
     }
-}
+} */
   </style>
   
   
