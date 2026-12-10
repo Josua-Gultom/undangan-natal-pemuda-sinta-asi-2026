@@ -277,6 +277,45 @@
         font-size: 20px;
     }
 }
+.hero-title {
+    text-align: center;
+    width: 100%;
+    line-height: 0.95;
+}
+
+.hero-title span {
+    display: block;
+}
+
+.hero-title .title-second-line {
+    white-space: nowrap;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .hero-title {
+        font-size: clamp(42px, 12vw, 58px);
+        letter-spacing: 0.02em;
+    }
+
+    .hero-title .title-second-line {
+        white-space: nowrap;
+        font-size: 0.88em;
+    }
+}
+/* Perbaikan judul THE FINAL CUT di HP */
+@media (max-width: 650px) {
+    .opening-content h1 {
+        font-size: clamp(2.8rem, 11.5vw, 4.6rem);
+        line-height: 0.95;
+        letter-spacing: 0.025em;
+    }
+
+    .opening-content h1 span {
+        display: block;
+        white-space: nowrap;
+    }
+}
   </style>
   
   
@@ -302,9 +341,10 @@
     <div class="opening-content section-inner">
      <p class="eyebrow canva-text">✦ &nbsp; YOU ARE INVITED &nbsp; ✦</p>
      <div class="gold-line"></div>
-     <h1 id="opening-title" class="canva-text" style="font-size: clamp(34pt, 5vw, 90pt);">THE
-      <br>
-      FINAL CUT</h1>
+     <h1 id="opening-title" class="canva-text">
+        <span>THE</span>
+        <span>FINAL CUT</span>
+    </h1>
      <p class="sub canva-text">CHRISTMAS IS THE STORY <br> OF <br> THE SAVIOR ENTERING OUR STORY</p>
      <p class="church canva-text">Ibadah &amp; Perayaan Natal Pemuda Sinta Asi Muara Teweh 2026</p>
     </div>
